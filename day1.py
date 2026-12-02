@@ -2044,7 +2044,7 @@ data="""635
 992
 222"""
 
-counts = Counter(( int(i) for i in data.split("\n")))
+counts = Counter( int(i) for i in data.split("\n"))
 
 ids = list(counts.keys())
 
